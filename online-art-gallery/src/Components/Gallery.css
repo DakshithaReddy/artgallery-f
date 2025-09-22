@@ -1,0 +1,51 @@
+/* src/Components/Gallery.css */
+.gallery {
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+  
+  h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .art-piece-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .art-piece-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .art-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  .art-piece-info {
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .art-piece-info h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+  
+  .art-piece-info p {
+    font-size: 1rem;
+    color: #555;
+  }
+  

@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.art-piece {
+  border: 1px solid #ddd;
+  margin: 10px;
+  padding: 10px;
+  display: inline-block;
+  width: 200px;
+  text-align: center;
+}
+
+.art-piece img {
+  max-width: 100%;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
